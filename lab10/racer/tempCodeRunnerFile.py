@@ -1,0 +1,1 @@
+/Applications/Стол Рабочий/pp2/lab10/
